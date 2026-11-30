@@ -9,6 +9,19 @@ Projeto em Python que:
 Candidatos: **Flavio Bolsonaro (22, azul)**, **Lula (13, vermelho)**, **Outros (amarelo, só no 1º turno)**.
 Percentuais sempre sobre votos válidos (brancos, nulos e abstenções excluídos).
 
+## TL;DR
+
+- **O que é:** painel web que acompanha a apuração do 2º turno presidencial de 2026 em tempo real, com dados oficiais do TSE, e compara com o 1º turno nas mesmas seções. Também traz scripts para analisar o horário de encerramento das urnas.
+- **Instalar:**
+  ```bash
+  git clone https://github.com/jpfranca-br/eleicoes-2026.git && cd eleicoes-2026
+  python -m venv .venv && source .venv/bin/activate      # Windows: .\.venv\Scripts\Activate.ps1
+  pip install -r requirements.txt
+  ```
+- **Rodar:** `python app.py` e abra `http://localhost:8000`. Os dados do 1º turno já vêm no repositório.
+- **Testar sem apuração ao vivo:** `python app.py --replay` reproduz o 1º turno como simulação.
+- **Servidor Linux:** veja o serviço systemd em [Linux: firewall e serviço](#linux-firewall-e-serviço).
+
 ## Requisitos
 
 - Python 3.11 ou superior (testado com 3.13).
